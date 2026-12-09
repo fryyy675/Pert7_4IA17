@@ -1,6 +1,6 @@
 # LA7 - Repository Activity Pertemuan 3 sampai 6
 
-**Nama  :** (Faisal Juliansyah Zaharu)
+**Nama  :** (Faisal Juliansyah Zahari)
 **Kelas :** 4IA17
 **NPM   :** (50423434)
 

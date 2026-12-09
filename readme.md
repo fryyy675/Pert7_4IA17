@@ -1,8 +1,8 @@
 # LA7 - Repository Activity Pertemuan 3 sampai 6
 
-**Nama  :** (isi nama Anda)
+**Nama  :** (Faisal Juliansyah Zaharu)
 **Kelas :** 4IA17
-**NPM   :** (isi NPM Anda)
+**NPM   :** (50423434)
 
 Repository ini berisi file activity (act) dari pertemuan 3 sampai 6 pada mata kuliah pemrograman Java. Seluruh aplikasi mengelola data **mahasiswa** dan menggunakan **MySQL** sebagai database. Dari pertemuan ke pertemuan, cara mengakses database dan struktur aplikasinya berkembang.
 
